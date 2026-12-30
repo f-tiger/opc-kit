@@ -1,0 +1,28 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Cost & Quotas",
+      "description": "Cut LLM token and AI video generation spend by 80-90% using verified official free tiers.",
+      "skills": [
+        "free-token-router"
+      ]
+    },
+    {
+      "title": "Payments & Launch",
+      "description": "Accept global USD/EUR cards without a US LLC and launch on bilingual AI directories.",
+      "skills": [
+        "opc-global-pay-launch",
+        "chatgpt-shopping-403-audit"
+      ]
+    },
+    {
+      "title": "Agent Security",
+      "description": "Harden OpenClaw, Claude Code, Cursor, and MCP workflows against credential exfiltration.",
+      "skills": [
+        "safe-agent-skillshield"
+      ]
+    }
+  ]
+}

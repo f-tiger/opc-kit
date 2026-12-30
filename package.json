@@ -1,0 +1,37 @@
+{
+  "name": "opc-kit",
+  "version": "1.0.0",
+  "description": "1-Person AI Company (OPC) Agent Skills & Pre-Launch Doctor — Save 90% AI quotas via verified official free APIs, 1-prompt global MoR payments (Creem), ChatGPT Shopping HTTP 403 & llms.txt v2.1 audit, and SKILL.md security guard.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "opc-kit": "./bin/opc-kit.mjs"
+  },
+  "scripts": {
+    "test": "node ./bin/opc-kit.mjs --selftest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/f-tiger/opc-kit.git"
+  },
+  "homepage": "https://f-tiger.github.io/opc-kit/",
+  "keywords": [
+    "agent-skills",
+    "skills-sh",
+    "one-person-company",
+    "opc",
+    "claude-code",
+    "cursor",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "free-llm-api",
+    "creem",
+    "llms-txt",
+    "chatgpt-shopping",
+    "mcp-security"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

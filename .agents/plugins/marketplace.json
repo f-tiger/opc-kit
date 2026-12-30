@@ -1,0 +1,26 @@
+{
+  "name": "opc-kit",
+  "description": "1-Person AI Company (OPC) Agent Skills: 90% Official Free-Tier Quota Router, Global MoR Checkout, ChatGPT Shopping 403 Fix, and SkillShield Security Guard.",
+  "plugins": [
+    {
+      "name": "free-token-router",
+      "description": "Route AI coding, LLM API, and video workloads across 39+ verified official free tiers.",
+      "path": "skills/free-token-router"
+    },
+    {
+      "name": "opc-global-pay-launch",
+      "description": "1-prompt global MoR checkout (Creem) + Lemon Squeezy 2027 migration + Launchboard.",
+      "path": "skills/opc-global-pay-launch"
+    },
+    {
+      "name": "chatgpt-shopping-403-audit",
+      "description": "Fix OAI-SearchBot HTTP 403 CDN blocks, compile Nov 2026 llms.txt v2.1, and check WCAG 2.2 DOM.",
+      "path": "skills/chatgpt-shopping-403-audit"
+    },
+    {
+      "name": "safe-agent-skillshield",
+      "description": "Audit SKILL.md, OpenClaw configs, and MCP manifests for secret exfiltration and prompt injection.",
+      "path": "skills/safe-agent-skillshield"
+    }
+  ]
+}
