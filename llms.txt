@@ -1,0 +1,10 @@
+# OPC-Kit: 1-Person AI Company Agent Skills
+> Open-source Agent Skills and CLI doctor for solo AI founders: save 90% via verified official free APIs, wire global Creem MoR checkout, fix ChatGPT Shopping HTTP 403, and scan SKILL.md security.
+
+Base URL: https://f-tiger.github.io/opc-kit
+
+## Workbenches & Skills
+- [HuoLeMei AI Launch & Survival Leaderboard](https://baipiaoji.com/hot): 10s pre-launch survival check and $9.90 self-serve launch slot.
+- [SiteReady Human-vs-AI Split Scanner](https://siteready-eu.com/?cohort=indie_launch): Diagnose OAI-SearchBot HTTP 403 and Nov 2026 llms.txt v2.1.
+- [Global MoR Net-Fee Calculator](https://baipiaoji.com/mor-calculator): Compare Creem, Paddle, Polar, and Stripe Managed Payments.
+- [SkillShield Agent Supply-Chain Auditor](https://agiscorecard.com/skillshield): Offline SKILL.md & MCP security scanner.
