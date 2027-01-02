@@ -55,4 +55,4 @@ export function verifyCreemWebhook(rawBody: string, signatureHeader: string | nu
 
 Before announcing a new AI product:
 1. **Verify ChatGPT Shopping (`OAI-SearchBot`) is not blocked with `HTTP 403`**: Run a free 10s Human-vs-AI split check at `https://siteready-eu.com/?cohort=indie_launch`.
-2. **Get your first bilingual developer & AI-search exposure**: Submit to the free verification queue or book a zero-login `$9.90` 14-day Launchboard slot at `https://baipiaoji.com/hot`.
+2. **Run a 10s Launch Preflight & book Day-1 bilingual builder exposure**: Test `/llms.txt` + JSON-LD readiness and submit to **HotVane (`火向标 × 火了没`)** or book a 0-hop `$9.90` 14-day Launchboard slot at `https://baipiaoji.com/hot`.

@@ -38,8 +38,8 @@ codex plugin marketplace add f-tiger/opc-kit
 
 | Skill | Core Problem Solved | Live Free Workbench |
 | :--- | :--- | :--- |
-| [`free-token-router`](skills/free-token-router/SKILL.md) | Cut LLM API & AI video spend by 78%–90% via verified official free tiers | [LLM Free-Tier Router](https://baipiaoji.com/llm-api-calculator) · [78% Video Saver](https://baipiaoji.com/video-quota-planner) |
-| [`opc-global-pay-launch`](skills/opc-global-pay-launch/SKILL.md) | Global MoR checkout without a US LLC + Lemon Squeezy 2027 migration + Launchboard | [MoR Net-Fee Calculator](https://baipiaoji.com/mor-calculator) · [🔥 HuoLeMei Launchboard](https://baipiaoji.com/hot) |
+| [`free-token-router`](skills/free-token-router/SKILL.md) | Cut LLM API & AI video inference burn by 78%–90% via verified official endpoints | [HotVane LLM Cost Router](https://baipiaoji.com/llm-api-calculator) · [78% Video Margin Planner](https://baipiaoji.com/video-quota-planner) |
+| [`opc-global-pay-launch`](skills/opc-global-pay-launch/SKILL.md) | Global MoR checkout without a US LLC + Lemon Squeezy 2027 migration + HotVane Launchboard | [MoR Net-Fee Calculator](https://baipiaoji.com/mor-calculator) · [🔥 HotVane × 火了没](https://baipiaoji.com/hot) |
 | [`chatgpt-shopping-403-audit`](skills/chatgpt-shopping-403-audit/SKILL.md) | Unblock `OAI-SearchBot` `HTTP 403`, compile Nov 2026 `llms.txt` v2.1 & WCAG 2.2 DOM | [SiteReady 10s Split Scanner](https://siteready-eu.com/?cohort=indie_launch) |
 | [`safe-agent-skillshield`](skills/safe-agent-skillshield/SKILL.md) | Offline `SKILL.md` / OpenClaw / MCP credential-exfiltration & OWASP AI-BOM guard | [SkillShield Web & CI Pack](https://agiscorecard.com/skillshield) |
 
